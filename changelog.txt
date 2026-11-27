@@ -1,3 +1,6 @@
+20261127::apspExcelComparator::add option to ignore data types
+20261127::apspExcelComparator::change memo font to monospace
+20261127::apspExcelComparator::add button to reveal directory in explorer
 20261110::apspExcelComparator::init
 20261109::apspPdfOkometr::update button icons and tooltips
 20261105::apspPdfOkometr::add button to refresh the table, useful if selected directory content changes
